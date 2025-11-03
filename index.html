@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-key="title">KISAN MITRA : WASTE TO WEALTH</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        body {
+    background: url('images/welcomeimg.jpg') no-repeat center center fixed;
+    background-size: cover;
+    min-height: 100vh;
+         }
+        /* Navbar light green background */
+        .navbar-light-green {
+            background-color: #90EE90; /* Light Green */
+        }
+
+        .navbar-light-green .navbar-brand {
+            color: #155724; /* Dark green text for contrast */
+            font-weight: 700;
+            font-size: 1.3rem;
+            letter-spacing: 1px;
+        }
+
+        .navbar-light-green .form-select,
+        .navbar-light-green .btn {
+            border: 1px solid #155724;
+        }
+
+        /* Animated rainbow-fade for welcome text */
+        @keyframes rainbowFade {
+            0% { color: #2E8B57; }
+            20% { color: #FFD700; }
+            40% { color: #FF8C00; }
+            60% { color: #1E90FF; }
+            80% { color: #32CD32; }
+            100% { color: #2E8B57; }
+        }
+
+        .animated-welcome {
+            animation: rainbowFade 4s infinite alternate;
+            font-weight: bold;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-container {
+            position: relative;
+            overflow: hidden;
+            padding: 80px 0;
+            font-size: 1.5rem;
+        }
+
+    </style>
+</head>
+<body>
+    
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light-green">
+        <div class="container-fluid">
+            <a class="navbar-brand text-uppercase" href="#" data-key="title">
+                KISAN MITRA : WASTE TO WEALTH
+            </a>
+            <div class="ms-auto">
+                <select onchange="setLanguage(this.value)" class="form-select w-auto d-inline">
+                    <option value="en">English</option>
+                    <option value="hi">हिंदी</option>
+                    <option value="mr">मराठी</option>
+                </select>
+                <a href="login.html" class="btn btn-light ms-2" data-key="login">Login</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="hero-container container text-center mt-5">
+        <h1 data-key="welcome" class="animated-welcome">Welcome to Kisan Mitra!</h1>
+        <p class="lead" style="color: white;"><b>Your guide to composting and modern farming techniques.</b></p>
+    </div>
+
+    <!-- Cards Section -->
+    <div class="container mt-5">
+        <div class="row g-4">
+            <!-- Card 1 -->
+            <div class="col-md-6">
+                <div class="card shadow h-100 small-card">
+                    <img src="images/composting.jpg" class="card-img-top small-card-img" alt="Composting">
+                    <div class="card-body text-center">
+                        <h5 class="card-title" data-key="composting">Learn Composting</h5>
+                       <h2><p class="card-text" data-key="discoverComposting">Discover how to turn waste into nutrient-rich compost for your crops</p></h2>
+                        <a href="learn_composting.html" class="btn btn-primary btn-sm">Explore</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="col-md-6">
+                <div class="card shadow h-100 small-card">
+                    <img src="images/Farming.jpg" class="card-img-top small-card-img" alt="Farming Basics">
+                    <div class="card-body text-center">
+                        <h5 class="card-title" data-key="farmingBasics">Farming Basics</h5>
+                       <h2><p class="card-text" data-key="learnFarming">Essential farming techniques and tips for better yields.</p></h2>
+                        <a href="farming-basics.html" class="btn btn-primary btn-sm">Explore</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="col-md-6">
+                <div class="card shadow h-100 small-card">
+                    <img src="images/FarmTools.jpg" class="card-img-top small-card-img" alt="Farming Tools">
+                    <div class="card-body text-center">
+                        <h5 class="card-title" data-key="farmingTools">Farming Tools</h5>
+                     <h2> <p class="card-text" data-key="Calculations">"Calculator , Helpers Guides</p></h2>
+                        <a href="farming-tools.html" class="btn btn-primary btn-sm">Explore</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="col-md-6">
+                <div class="card shadow h-100 small-card">
+                    <img src="images/types.jpg" class="card-img-top small-card-img" alt="Composting Types">
+                    <div class="card-body text-center">
+                        <h5 class="card-title" data-key="compostingTypes">Composting Types</h5>
+                      <h2> <p class="card-text"data-key="typesInfo">Types & Their Information</p></h2>
+                        <a href="types-composting.html" class="btn btn-primary btn-sm">Explore</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="data/translations.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

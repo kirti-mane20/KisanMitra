@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Types of Composting - Kisan Mitra</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css" />
+  <style>
+    body {
+      background: url('images/Compost.jpg') no-repeat center center fixed;
+      background-size: cover;
+      min-height: 100vh;
+    }
+    img {
+      height: 300px;
+      width: 100%;
+      object-fit: cover;
+    }
+    header {
+      background-color: rgba(144, 238, 144, 0.95);
+      padding: 15px 20px;
+      font-weight: bold;
+      font-size: 20px;
+      color: #2e7d32;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    select {
+      padding: 5px 10px;
+      border-radius: 5px;
+      border: 1px solid #2e7d32;
+      background-color: white;
+      font-weight: bold;
+      color: #2e7d32;
+    }
+    select:hover {
+      background-color: #e8f5e9;
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <span data-key="title">KISAN MITRA : WASTE TO WEALTH</span>
+
+    <!-- 🔽 Language Dropdown -->
+    <select onchange="setLanguage(this.value)">
+      <option value="en">English</option>
+      <option value="hi">हिंदी</option>
+      <option value="mr">मराठी</option>
+    </select>
+  </header>
+
+  <div class="container mt-5">
+    <h2 class="text-center mb-5" data-key="main-heading">Types of Composting</h2>
+
+    <div class="row row-cols-1 row-cols-md-2 g-4">
+      <!-- Aerobic Composting -->
+      <div class="col">
+        <div class="card h-100">
+          <img src="images/aerobic.jpg" class="card-img-top" alt="Aerobic Composting">
+          <div class="card-body">
+            <h5 class="card-title" data-key="aerobic-title">1. Aerobic Composting</h5>
+            <p class="card-text" data-key="aerobic-desc">
+              Aerobic composting is the most common method. It uses oxygen-loving microbes to break down organic waste like leaves, food scraps, and grass clippings. Regular turning of the pile ensures good airflow and speeds up decomposition.
+            </p>
+            <ul>
+              <li data-key="aerobic-li1">Faster decomposition</li>
+              <li data-key="aerobic-li2">Low odor</li>
+              <li data-key="aerobic-li3">Needs regular turning</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Anaerobic Composting -->
+      <div class="col">
+        <div class="card h-100">
+          <img src="images/anaerobic.jpg" class="card-img-top" alt="Anaerobic Composting">
+          <div class="card-body">
+            <h5 class="card-title" data-key="anaerobic-title">2. Anaerobic Composting</h5>
+            <p class="card-text" data-key="anaerobic-desc">
+              Anaerobic composting happens in the absence of oxygen. It’s slower and often used in enclosed bins or underground pits. It produces methane and can have strong odors, but is useful for processing large amounts of waste.
+            </p>
+            <ul>
+              <li data-key="anaerobic-li1">Doesn't require turning</li>
+              <li data-key="anaerobic-li2">Slower process</li>
+              <li data-key="anaerobic-li3">Produces gases like methane</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Vermicomposting -->
+      <div class="col">
+        <div class="card h-100">
+          <img src="images/vermicomposting.jpg" class="card-img-top" alt="Vermicomposting">
+          <div class="card-body">
+            <h5 class="card-title" data-key="vermi-title">3. Vermicomposting</h5>
+            <p class="card-text" data-key="vermi-desc">
+              Vermicomposting uses worms (usually red wigglers) to eat and break down organic matter into rich compost called worm castings. It's great for small-scale or indoor composting, especially kitchen waste.
+            </p>
+            <ul>
+              <li data-key="vermi-li1">Fast and efficient</li>
+              <li data-key="vermi-li2">Worm castings are highly nutritious</li>
+              <li data-key="vermi-li3">Requires care of worms (moisture, temperature)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bokashi Composting -->
+      <div class="col">
+        <div class="card h-100">
+          <img src="images/bokashicomposting.jpg" class="card-img-top" alt="Bokashi Composting">
+          <div class="card-body">
+            <h5 class="card-title" data-key="bokashi-title">4. Bokashi Composting</h5>
+            <p class="card-text" data-key="bokashi-desc">
+              Bokashi is a fermentation method that uses microorganisms in bran to break down food scraps, including meat and dairy. It’s done in airtight buckets and produces a pre-compost that can be buried to finish breaking down.
+            </p>
+            <ul>
+              <li data-key="bokashi-li1">Works well indoors</li>
+              <li data-key="bokashi-li2">Handles meat and dairy</li>
+              <li data-key="bokashi-li3">Requires special Bokashi bran</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="text-center mt-5">
+      <a href="index.html" class="btn btn-success" data-key="back-btn">← Back to Home</a>
+    </div>
+  </div>
+
+  <!-- 🌐 Language Switcher Script -->
+  <script>
+    const translations = {
+      hi: {
+        title: "किसान मित्र : अपशिष्ट से संपदा",
+        "main-heading": "कम्पोस्टिंग के प्रकार",
+        "aerobic-title": "1. एरोबिक कम्पोस्टिंग",
+        "aerobic-desc": "एरोबिक कम्पोस्टिंग सबसे आम विधि है, जिसमें ऑक्सीजन-प्रेमी जीवाणु पत्तियों, भोजन के अवशेषों और घास जैसी जैविक सामग्री को तोड़ते हैं। ढेर को नियमित रूप से पलटने से हवा का प्रवाह बना रहता है और प्रक्रिया तेज होती है।",
+        "aerobic-li1": "तेज़ अपघटन",
+        "aerobic-li2": "कम गंध",
+        "aerobic-li3": "नियमित पलटने की आवश्यकता",
+        "anaerobic-title": "2. एनारोबिक कम्पोस्टिंग",
+        "anaerobic-desc": "एनारोबिक कम्पोस्टिंग ऑक्सीजन की अनुपस्थिति में होती है। यह धीमी प्रक्रिया है और अक्सर बंद डिब्बों या गड्ढों में की जाती है। इसमें मीथेन जैसी गैसें उत्पन्न होती हैं।",
+        "anaerobic-li1": "पलटने की आवश्यकता नहीं",
+        "anaerobic-li2": "धीमी प्रक्रिया",
+        "anaerobic-li3": "मीथेन जैसी गैसें बनती हैं",
+        "vermi-title": "3. वर्मीकम्पोस्टिंग",
+        "vermi-desc": "वर्मीकम्पोस्टिंग में केंचुए (जैसे रेड विगलर) जैविक पदार्थों को खाकर पोषक कम्पोस्ट बनाते हैं। यह छोटे पैमाने या घर के अंदर के कचरे के लिए उपयुक्त है।",
+        "vermi-li1": "तेज़ और प्रभावी",
+        "vermi-li2": "केंचुए का मल अत्यधिक पोषक होता है",
+        "vermi-li3": "केंचुओं की देखभाल आवश्यक (नमी, तापमान)",
+        "bokashi-title": "4. बोकाशी कम्पोस्टिंग",
+        "bokashi-desc": "बोकाशी एक किण्वन विधि है जो ब्रान में सूक्ष्मजीवों का उपयोग करके भोजन के अवशेषों (यहाँ तक कि मांस और डेयरी) को तोड़ती है।",
+        "bokashi-li1": "घर के अंदर भी किया जा सकता है",
+        "bokashi-li2": "मांस और डेयरी को संभाल सकता है",
+        "bokashi-li3": "विशेष बोकाशी ब्रान की आवश्यकता होती है",
+        "back-btn": "← मुख्य पृष्ठ पर जाएं"
+      },
+      mr: {
+        title: "शेतकरी मित्र : कचऱ्यापासून संपत्ती",
+        "main-heading": "कंपोस्टिंगचे प्रकार",
+        "aerobic-title": "1. एरोबिक कंपोस्टिंग",
+        "aerobic-desc": "एरोबिक कंपोस्टिंग ही सर्वात सामान्य पद्धत आहे. यात ऑक्सिजनप्रिय जीवाणू सेंद्रिय कचरा जसे पाने, अन्नाचे तुकडे आणि गवत विघटित करतात.",
+        "aerobic-li1": "जलद विघटन",
+        "aerobic-li2": "कमी दुर्गंधी",
+        "aerobic-li3": "नियमित उलथण्याची गरज",
+        "anaerobic-title": "2. ऍनॅरोबिक कंपोस्टिंग",
+        "anaerobic-desc": "ऍनॅरोबिक कंपोस्टिंग ऑक्सिजनशिवाय होते. ही प्रक्रिया हळू असते आणि मीथेन सारखी वायू तयार करते.",
+        "anaerobic-li1": "उलथण्याची गरज नाही",
+        "anaerobic-li2": "धीमी प्रक्रिया",
+        "anaerobic-li3": "मीथेन सारखे वायू तयार होतात",
+        "vermi-title": "3. वर्मीकंपोस्टिंग",
+        "vermi-desc": "वर्मीकंपोस्टिंगमध्ये गांडुळे सेंद्रिय पदार्थ खातात आणि पोषक कंपोस्ट तयार करतात.",
+        "vermi-li1": "जलद आणि कार्यक्षम",
+        "vermi-li2": "गांडुळ खत पोषक असते",
+        "vermi-li3": "गांडुळांची काळजी आवश्यक (आर्द्रता, तापमान)",
+        "bokashi-title": "4. बोकाशी कंपोस्टिंग",
+        "bokashi-desc": "बोकाशी ही किण्वन पद्धत आहे जी ब्रॅनमधील सूक्ष्मजीवांद्वारे अन्नकचरा विघटित करते.",
+        "bokashi-li1": "घरातही करता येते",
+        "bokashi-li2": "मांस व दुग्धजन्य पदार्थ हाताळते",
+        "bokashi-li3": "विशेष बोकाशी ब्रॅन लागतो",
+        "back-btn": "← मुख्य पृष्ठावर जा"
+      }
+    };
+
+    function setLanguage(lang) {
+      document.querySelectorAll("[data-key]").forEach((el) => {
+        const key = el.getAttribute("data-key");
+        if (translations[lang] && translations[lang][key]) {
+          el.textContent = translations[lang][key];
+        } else if (lang === "en") {
+          location.reload();
+        }
+      });
+    }
+  </script>
+</body>
+</html>

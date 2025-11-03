@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Farming Basics - Kisan Mitra</title>
+    <style>
+        body {
+            background: url('images/farmbasic.jpg') no-repeat center center fixed;
+            background-size: cover;
+            min-height: 100vh;
+            font-family: Arial, sans-serif;
+            color: #333;
+        }
+        header {
+            background-color: #90ee90;
+            padding: 1rem 2rem;
+            font-weight: bold;
+            color: #004d00;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        header select {
+            padding: 0.3rem 0.5rem;
+            border-radius: 4px;
+            border: 1px solid #ccc;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        h2 {
+            color: #0b0474;
+            text-align: center;
+            margin-top: 2rem;
+            font-size: 2rem; 
+        }
+        ul {
+            max-width: 700px;
+            margin: 2rem auto;
+            padding-left: 1.5rem;
+            font-size: 1.1rem;
+            line-height: 1.6;
+            background: white;
+            box-shadow: 0 0 15px rgba(0,0,0,0.1);
+            border-radius: 6px;
+            padding: 2rem;
+        }
+        li {
+            margin-bottom: 1.5rem;
+        }
+        li strong {
+            display: block;
+            margin-bottom: 0.3rem;
+            color: #2e7d32;
+        }
+        .btn-back {
+            display: block;
+            width: max-content;
+            margin: 0 auto 2rem auto;
+            background-color: #0b5ed7;
+            color: white;
+            padding: 0.5rem 1.3rem;
+            border: none;
+            border-radius: 4px;
+            text-decoration: none;
+            font-weight: 600;
+            text-align: center;
+            cursor: pointer;
+        }
+        .btn-back:hover {
+            background-color: #084298;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <span data-key="title">KISAN MITRA : WASTE TO WEALTH</span>
+
+    <!-- 🔽 Language Dropdown -->
+    <select onchange="setLanguage(this.value)">
+        <option value="en">English</option>
+        <option value="hi">हिंदी</option>
+        <option value="mr">मराठी</option>
+    </select>
+</header>
+
+<h2 data-key="farmingBasics">Farming Basics</h2>
+
+<ul>
+  <li data-key="tip1"></li>
+  <li data-key="tip2"></li>
+  <li data-key="tip3"></li>
+  <li data-key="tip4"></li>
+  <li data-key="tip5"></li>
+  <li data-key="tip6"></li>
+  <li data-key="tip7"></li>
+  <li data-key="tip8"></li>
+  <li data-key="tip9"></li>
+  <li data-key="tip10"></li>
+  <li data-key="tip11"></li>
+  <li data-key="tip12"></li>
+  <li data-key="tip13"></li>
+  <li data-key="tip14"></li>
+  <li data-key="tip15"></li>
+  <li data-key="tip16"></li>
+  <li data-key="tip17"></li>
+  <li data-key="tip18"></li>
+  <li data-key="tip19"></li>
+</ul>
+
+<a href="index.html" class="btn-back">Back to Home</a>
+
+<!-- Translation and language switching scripts -->
+<script src="data/translations.js"></script>
+<script src="js/script.js"></script>
+
+<script>
+  // Ensure the correct language is loaded on page load
+  const savedLang = localStorage.getItem("lang") || "en";
+  document.querySelector("select").value = savedLang;
+  if (typeof setLanguage === "function") setLanguage(savedLang);
+</script>
+
+</body>
+</html>

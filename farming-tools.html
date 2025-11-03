@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Farming Tools - Kisan Mitra</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: url('images/toolfarm.jpg') no-repeat center center fixed;
+      background-size: cover;
+      min-height: 100vh;
+    }
+    header {
+      background-color: #90ee90;
+      padding: 15px 20px;
+      font-weight: bold;
+      font-size: 20px;
+      position: relative;
+      color: #2e7d32;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header span {
+      font-size: 1.2em;
+    }
+    select {
+      padding: 5px 10px;
+      border-radius: 5px;
+      border: 1px solid #2e7d32;
+      background-color: white;
+      font-weight: bold;
+      color: #2e7d32;
+    }
+    select:hover {
+      background-color: #e8f5e9;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: 30px auto 40px;
+    }
+    h1, h2 {
+      color: #09410c;
+      text-align: center;
+    }
+    p.intro {
+      text-align: center;
+      margin-bottom: 40px;
+      font-size: 1.1em;
+    }
+
+    .tools-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .tool-card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 8px rgb(0 0 0 / 0.15);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s ease-in-out;
+    }
+    .tool-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 15px rgb(0 0 0 / 0.3);
+    }
+    .tool-card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+    .tool-content {
+      padding: 15px 20px;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+    .tool-content h3 {
+      margin: 0 0 10px 0;
+      color: #2e7d32;
+    }
+    .tool-content p {
+      flex-grow: 1;
+      font-size: 0.95em;
+      color: #333;
+    }
+    img {
+      height: auto;
+      width: auto;
+    }
+    .btn-back {
+      display: block;
+      width: max-content;
+      margin: 2rem auto 2rem auto;
+      background-color: #0b5ed7;
+      color: white;
+      padding: 0.5rem 1.3rem;
+      border: none;
+      border-radius: 4px;
+      text-decoration: none;
+      font-weight: 600;
+      text-align: center;
+      cursor: pointer;
+    }
+    .btn-back:hover {
+      background-color: #084298;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <span data-key="title">KISAN MITRA : WASTE TO WEALTH</span>
+    <select onchange="setLanguage(this.value)">
+      <option value="en">English</option>
+      <option value="hi">हिंदी</option>
+      <option value="mr">मराठी</option>
+    </select>
+  </header>
+
+  <main>
+    <h1 data-key="main-heading">Physical Farming Tools</h1>
+    <p class="intro" data-key="intro">
+      Explore these essential farming tools used by farmers worldwide for various agricultural activities.
+    </p>
+
+    <div class="tools-grid">
+      <div class="tool-card">
+        <img src="images/ploww.jpg" alt="Plow" />
+        <div class="tool-content">
+          <h3 data-key="plow-title">Plow</h3>
+          <p data-key="plow-desc">A plow is used for turning over and breaking up soil before planting crops, preparing the ground for sowing.</p>
+        </div>
+      </div>
+
+      <div class="tool-card">
+        <img src="images/hoe.jpg" alt="Hoe" />
+        <div class="tool-content">
+          <h3 data-key="hoe-title">Hoe</h3>
+          <p data-key="hoe-desc">A hoe is used to shape soil, remove weeds, clear soil, and harvest root crops like potatoes.</p>
+        </div>
+      </div>
+
+      <div class="tool-card">
+        <img src="images/sickle.jpg" alt="Sickle" />
+        <div class="tool-content">
+          <h3 data-key="sickle-title">Sickle</h3>
+          <p data-key="sickle-desc">A sickle is a hand-held agricultural tool with a curved blade used for harvesting crops or cutting grass.</p>
+        </div>
+      </div>
+
+      <div class="tool-card">
+        <img src="images/spade.jpg" alt="Spade" />
+        <div class="tool-content">
+          <h3 data-key="spade-title">Spade</h3>
+          <p data-key="spade-desc">A spade is used for digging, edging, lifting sod, and cutting roots during gardening or farming.</p>
+        </div>
+      </div>
+
+      <div class="tool-card">
+        <img src="images/seedrill.png" alt="Seed Drill" />
+        <div class="tool-content">
+          <h3 data-key="seed-title">Seed Drill</h3>
+          <p data-key="seed-desc">The seed drill plants seeds at equal distances and proper depth, ensuring better germination and crop yield.</p>
+        </div>
+      </div>
+
+      <div class="tool-card">
+        <img src="images/trctr.jpg" alt="Tractor" />
+        <div class="tool-content">
+          <h3 data-key="tractor-title">Tractor</h3>
+          <p data-key="tractor-desc">A tractor is a powerful vehicle used to pull heavy farm equipment, plow fields, and transport goods.</p>
+        </div>
+      </div>
+
+      <div class="tool-card">
+        <img src="images/cmbhar.jpg" alt="Combine Harvester" />
+        <div class="tool-content">
+          <h3 data-key="harvester-title">Combine Harvester</h3>
+          <p data-key="harvester-desc">This machine combines reaping, threshing, and winnowing into a single process to harvest crops efficiently.</p>
+        </div>
+      </div>
+
+      <!-- 🌾 New Tool 1: Sprayer -->
+      <div class="tool-card">
+        <img src="images/sprayer.jpg" alt="Sprayer" />
+        <div class="tool-content">
+          <h3 data-key="sprayer-title">Sprayer</h3>
+          <p data-key="sprayer-desc">A sprayer is used to apply pesticides, herbicides, and fertilizers evenly over crops for better protection and growth.</p>
+        </div>
+      </div>
+
+      <!-- 💧 New Tool 2: Water Pump -->
+      <div class="tool-card">
+        <img src="images/waterpump.jpg" alt="Water Pump" />
+        <div class="tool-content">
+          <h3 data-key="pump-title">Water Pump</h3>
+          <p data-key="pump-desc">A water pump helps in drawing water from wells, rivers, or tanks for irrigation purposes in the field.</p>
+        </div>
+      </div>
+    </div>
+
+    <a href="index.html" class="btn-back" data-key="back-btn">Back to Home</a>
+  </main>
+
+  <!-- 🌐 Language Switcher Script -->
+  <script>
+    const translations = {
+      hi: {
+        title: "किसान मित्र : अपशिष्ट से संपदा",
+        "main-heading": "कृषि उपकरण",
+        intro: "दुनिया भर में किसानों द्वारा उपयोग किए जाने वाले इन आवश्यक कृषि उपकरणों का अन्वेषण करें।",
+        "plow-title": "हल",
+        "plow-desc": "हल का उपयोग मिट्टी को पलटने और बुवाई से पहले तोड़ने के लिए किया जाता है।",
+        "hoe-title": "खुरपी",
+        "hoe-desc": "खुरपी का उपयोग मिट्टी को आकार देने, खरपतवार हटाने और जड़ वाली फसलों की खुदाई के लिए किया जाता है।",
+        "sickle-title": "दरांती",
+        "sickle-desc": "दरांती एक हंसिया आकार का औजार है जिसका उपयोग फसल काटने या घास काटने के लिए किया जाता है।",
+        "spade-title": "फावड़ा",
+        "spade-desc": "फावड़ा खुदाई, किनारों की सफाई, घास उठाने और जड़ों को काटने में उपयोग किया जाता है।",
+        "seed-title": "बीज बोने की मशीन",
+        "seed-desc": "यह मशीन बीजों को समान दूरी और उचित गहराई पर बोती है।",
+        "tractor-title": "ट्रैक्टर",
+        "tractor-desc": "ट्रैक्टर का उपयोग भारी कृषि उपकरण खींचने और खेतों की जुताई के लिए किया जाता है।",
+        "harvester-title": "कंबाइन हार्वेस्टर",
+        "harvester-desc": "यह मशीन कटाई, मड़ाई और सफाई की प्रक्रिया को एक साथ करती है।",
+        "sprayer-title": "स्प्रेयर",
+        "sprayer-desc": "स्प्रेयर का उपयोग फसलों पर कीटनाशक, खरपतवार नाशक और उर्वरक समान रूप से छिड़कने के लिए किया जाता है।",
+        "pump-title": "पानी का पंप",
+        "pump-desc": "पानी का पंप कुओं, नदियों या टैंकों से सिंचाई के लिए पानी निकालने में मदद करता है।",
+        "back-btn": "मुख्य पृष्ठ पर जाएं"
+      },
+      mr: {
+        title: "शेतकरी मित्र : कचऱ्यापासून संपत्ती",
+        "main-heading": "कृषी साधने",
+        intro: "शेतकरी जगभरात वापरत असलेली ही महत्त्वाची कृषी साधने जाणून घ्या.",
+        "plow-title": "नांगर",
+        "plow-desc": "नांगर जमिनीची नांगरणी करून बियाणे पेरण्यासाठी जमीन तयार करतो.",
+        "hoe-title": "कोयता",
+        "hoe-desc": "कोयत्याचा वापर माती सैल करण्यासाठी, तण काढण्यासाठी आणि पीक खोदण्यासाठी होतो.",
+        "sickle-title": "वाकडा कोयता",
+        "sickle-desc": "हा हाताने वापरण्यात येणारा वाकडा धार असलेला साधन पीक कापण्यासाठी वापरतात.",
+        "spade-title": "फावडे",
+        "spade-desc": "फावड्याचा वापर खणणे, कडे काढणे आणि मुळे कापण्यासाठी होतो.",
+        "seed-title": "बीज पेरणी यंत्र",
+        "seed-desc": "हे यंत्र समान अंतरावर आणि योग्य खोलीवर बियाणे पेरते.",
+        "tractor-title": "ट्रॅक्टर",
+        "tractor-desc": "ट्रॅक्टरचा वापर जड साधने ओढण्यासाठी आणि शेती कामांसाठी होतो.",
+        "harvester-title": "कंबाईन हार्वेस्टर",
+        "harvester-desc": "ही यंत्रणा एकाच वेळी पीक कापणी, मळणी आणि स्वच्छता करते.",
+        "sprayer-title": "फवारणी यंत्र",
+        "sprayer-desc": "फवारणी यंत्राचा वापर कीटकनाशके आणि खतांचे फवारणीसाठी होतो.",
+        "pump-title": "पाण्याचा पंप",
+        "pump-desc": "हा पंप विहिरीतून किंवा नदीतून सिंचनासाठी पाणी खेचण्यासाठी वापरतात.",
+        "back-btn": "मुख्य पृष्ठावर जा"
+      }
+    };
+
+    function setLanguage(lang) {
+      document.querySelectorAll("[data-key]").forEach((el) => {
+        const key = el.getAttribute("data-key");
+        if (translations[lang] && translations[lang][key]) {
+          el.textContent = translations[lang][key];
+        } else if (lang === "en") {
+          location.reload();
+        }
+      });
+    }
+  </script>
+</body>
+</html>
